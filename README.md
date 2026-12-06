@@ -15,6 +15,7 @@ Kreator video explainer **@padmanegara** — Ekonomi, Politik, Sejarah, dan Sain
 ## Repo utama
 
 - [padmanegara86.github.io](https://github.com/padmanegara86/padmanegara86.github.io) — landing page padmanegara.my.id (HTML + CSS, GitHub Pages)
+- [bank-ide-konten-lite](https://github.com/padmanegara86/bank-ide-konten-lite) — 15 ide topik explainer + kalender konten 7 hari, gratis
 
 ## Tools
 
